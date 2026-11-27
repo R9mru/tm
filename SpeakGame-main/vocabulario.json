@@ -1,0 +1,738 @@
+{
+  "common": {
+    "fácil": [
+      {
+        "pt": "gato",
+        "en": "cat",
+        "emoji": "🐱",
+        "accepted": [
+          "cat"
+        ]
+      },
+      {
+        "pt": "cachorro",
+        "en": "dog",
+        "emoji": "🐶",
+        "accepted": [
+          "dog"
+        ]
+      },
+      {
+        "pt": "maçã",
+        "en": "apple",
+        "emoji": "🍎",
+        "accepted": [
+          "apple"
+        ]
+      },
+      {
+        "pt": "leite",
+        "en": "milk",
+        "emoji": "🥛",
+        "accepted": [
+          "milk"
+        ]
+      },
+      {
+        "pt": "sol",
+        "en": "sun",
+        "emoji": "☀️",
+        "accepted": [
+          "sun"
+        ]
+      },
+      {
+        "pt": "livro",
+        "en": "book",
+        "emoji": "📚",
+        "accepted": [
+          "book"
+        ]
+      },
+      {
+        "pt": "água",
+        "en": "water",
+        "emoji": "💧",
+        "accepted": [
+          "water"
+        ]
+      },
+      {
+        "pt": "pão",
+        "en": "bread",
+        "emoji": "🍞",
+        "accepted": [
+          "bread"
+        ]
+      },
+      {
+        "pt": "árvore",
+        "en": "tree",
+        "emoji": "🌳",
+        "accepted": [
+          "tree"
+        ]
+      },
+      {
+        "pt": "carro",
+        "en": "car",
+        "emoji": "🚗",
+        "accepted": [
+          "car"
+        ]
+      },
+      {
+        "pt": "banana",
+        "en": "banana",
+        "emoji": "🍌",
+        "accepted": [
+          "banana"
+        ]
+      },
+      {
+        "pt": "cadeira",
+        "en": "chair",
+        "emoji": "🪑",
+        "accepted": [
+          "chair"
+        ]
+      },
+      {
+        "pt": "peixe",
+        "en": "fish",
+        "emoji": "🐟",
+        "accepted": [
+          "fish"
+        ]
+      },
+      {
+        "pt": "flor",
+        "en": "flower",
+        "emoji": "🌷",
+        "accepted": [
+          "flower"
+        ]
+      },
+      {
+        "pt": "mesa",
+        "en": "table",
+        "emoji": "🪑",
+        "accepted": [
+          "table"
+        ]
+      }
+    ],
+    "médio": [
+      {
+        "pt": "casa",
+        "en": "house",
+        "emoji": "🏠",
+        "accepted": [
+          "house"
+        ]
+      },
+      {
+        "pt": "escola",
+        "en": "school",
+        "emoji": "🏫",
+        "accepted": [
+          "school"
+        ]
+      },
+      {
+        "pt": "amigo",
+        "en": "friend",
+        "emoji": "🧑‍🤝‍🧑",
+        "accepted": [
+          "friend"
+        ]
+      },
+      {
+        "pt": "janela",
+        "en": "window",
+        "emoji": "🪟",
+        "accepted": [
+          "window"
+        ]
+      },
+      {
+        "pt": "amarelo",
+        "en": "yellow",
+        "emoji": "🟨",
+        "accepted": [
+          "yellow"
+        ]
+      },
+      {
+        "pt": "relógio",
+        "en": "clock",
+        "emoji": "🕒",
+        "accepted": [
+          "clock"
+        ]
+      },
+      {
+        "pt": "cidade",
+        "en": "city",
+        "emoji": "🏙️",
+        "accepted": [
+          "city"
+        ]
+      },
+      {
+        "pt": "chuva",
+        "en": "rain",
+        "emoji": "🌧️",
+        "accepted": [
+          "rain"
+        ]
+      },
+      {
+        "pt": "cozinha",
+        "en": "kitchen",
+        "emoji": "🍳",
+        "accepted": [
+          "kitchen"
+        ]
+      },
+      {
+        "pt": "montanha",
+        "en": "mountain",
+        "emoji": "⛰️",
+        "accepted": [
+          "mountain"
+        ]
+      },
+      {
+        "pt": "banheiro",
+        "en": "bathroom",
+        "emoji": "🚽",
+        "accepted": [
+          "bathroom"
+        ]
+      },
+      {
+        "pt": "café da manhã",
+        "en": "breakfast",
+        "emoji": "🥞",
+        "accepted": [
+          "breakfast"
+        ]
+      },
+      {
+        "pt": "rua",
+        "en": "street",
+        "emoji": "🛣️",
+        "accepted": [
+          "street"
+        ]
+      },
+      {
+        "pt": "família",
+        "en": "family",
+        "emoji": "👨‍👩‍👧",
+        "accepted": [
+          "family"
+        ]
+      },
+      {
+        "pt": "garrafa",
+        "en": "bottle",
+        "emoji": "🍼",
+        "accepted": [
+          "bottle"
+        ]
+      }
+    ],
+    "difícil": [
+      {
+        "pt": "tecnologia",
+        "en": "technology",
+        "emoji": "💻",
+        "accepted": [
+          "technology"
+        ]
+      },
+      {
+        "pt": "universidade",
+        "en": "university",
+        "emoji": "🎓",
+        "accepted": [
+          "university"
+        ]
+      },
+      {
+        "pt": "informação",
+        "en": "information",
+        "emoji": "ℹ️",
+        "accepted": [
+          "information"
+        ]
+      },
+      {
+        "pt": "pronúncia",
+        "en": "pronunciation",
+        "emoji": "🗣️",
+        "accepted": [
+          "pronunciation"
+        ]
+      },
+      {
+        "pt": "imaginação",
+        "en": "imagination",
+        "emoji": "💭",
+        "accepted": [
+          "imagination"
+        ]
+      },
+      {
+        "pt": "desenvolvimento",
+        "en": "development",
+        "emoji": "🛠️",
+        "accepted": [
+          "development"
+        ]
+      },
+      {
+        "pt": "responsabilidade",
+        "en": "responsibility",
+        "emoji": "📋",
+        "accepted": [
+          "responsibility"
+        ]
+      },
+      {
+        "pt": "conhecimento",
+        "en": "knowledge",
+        "emoji": "🧠",
+        "accepted": [
+          "knowledge"
+        ]
+      },
+      {
+        "pt": "possibilidade",
+        "en": "possibility",
+        "emoji": "✨",
+        "accepted": [
+          "possibility"
+        ]
+      },
+      {
+        "pt": "comunicação",
+        "en": "communication",
+        "emoji": "💬",
+        "accepted": [
+          "communication"
+        ]
+      },
+      {
+        "pt": "experiência",
+        "en": "experience",
+        "emoji": "🧩",
+        "accepted": [
+          "experience"
+        ]
+      },
+      {
+        "pt": "objetivo",
+        "en": "goal",
+        "emoji": "🎯",
+        "accepted": [
+          "goal"
+        ]
+      },
+      {
+        "pt": "desafio",
+        "en": "challenge",
+        "emoji": "🏆",
+        "accepted": [
+          "challenge"
+        ]
+      },
+      {
+        "pt": "estratégia",
+        "en": "strategy",
+        "emoji": "♟️",
+        "accepted": [
+          "strategy"
+        ]
+      },
+      {
+        "pt": "curiosidade",
+        "en": "curiosity",
+        "emoji": "🔎",
+        "accepted": [
+          "curiosity"
+        ]
+      }
+    ]
+  },
+  "gamer": {
+    "fácil": [
+      {
+        "pt": "bloco",
+        "en": "block",
+        "emoji": "🧱",
+        "accepted": [
+          "block"
+        ]
+      },
+      {
+        "pt": "espada",
+        "en": "sword",
+        "emoji": "⚔️",
+        "accepted": [
+          "sword"
+        ]
+      },
+      {
+        "pt": "pedra",
+        "en": "stone",
+        "emoji": "🪨",
+        "accepted": [
+          "stone"
+        ]
+      },
+      {
+        "pt": "moeda",
+        "en": "coin",
+        "emoji": "🪙",
+        "accepted": [
+          "coin"
+        ]
+      },
+      {
+        "pt": "slime",
+        "en": "slime",
+        "emoji": "🟢",
+        "accepted": [
+          "slime"
+        ]
+      },
+      {
+        "pt": "madeira",
+        "en": "wood",
+        "emoji": "🪵",
+        "accepted": [
+          "wood"
+        ]
+      },
+      {
+        "pt": "picareta",
+        "en": "pickaxe",
+        "emoji": "⛏️",
+        "accepted": [
+          "pickaxe"
+        ]
+      },
+      {
+        "pt": "monstro",
+        "en": "monster",
+        "emoji": "👾",
+        "accepted": [
+          "monster"
+        ]
+      },
+      {
+        "pt": "coração",
+        "en": "heart",
+        "emoji": "❤️",
+        "accepted": [
+          "heart"
+        ]
+      },
+      {
+        "pt": "portal",
+        "en": "portal",
+        "emoji": "🌀",
+        "accepted": [
+          "portal"
+        ]
+      },
+      {
+        "pt": "cubo",
+        "en": "cube",
+        "emoji": "🧊",
+        "accepted": [
+          "cube"
+        ]
+      },
+      {
+        "pt": "terra",
+        "en": "dirt",
+        "emoji": "🟫",
+        "accepted": [
+          "dirt"
+        ]
+      },
+      {
+        "pt": "pulo",
+        "en": "jump",
+        "emoji": "🦘",
+        "accepted": [
+          "jump"
+        ]
+      },
+      {
+        "pt": "avatar",
+        "en": "avatar",
+        "emoji": "🧍",
+        "accepted": [
+          "avatar"
+        ]
+      },
+      {
+        "pt": "mapa",
+        "en": "map",
+        "emoji": "🗺️",
+        "accepted": [
+          "map"
+        ]
+      }
+    ],
+    "médio": [
+      {
+        "pt": "minério",
+        "en": "ore",
+        "emoji": "💎",
+        "accepted": [
+          "ore"
+        ]
+      },
+      {
+        "pt": "ferramenta",
+        "en": "tool",
+        "emoji": "🛠️",
+        "accepted": [
+          "tool"
+        ]
+      },
+      {
+        "pt": "poção",
+        "en": "potion",
+        "emoji": "🧪",
+        "accepted": [
+          "potion"
+        ]
+      },
+      {
+        "pt": "baú",
+        "en": "chest",
+        "emoji": "🧰",
+        "accepted": [
+          "chest"
+        ]
+      },
+      {
+        "pt": "armadura",
+        "en": "armor",
+        "emoji": "🛡️",
+        "accepted": [
+          "armor"
+        ]
+      },
+      {
+        "pt": "aldeão",
+        "en": "villager",
+        "emoji": "🧑‍🌾",
+        "accepted": [
+          "villager"
+        ]
+      },
+      {
+        "pt": "bioma",
+        "en": "biome",
+        "emoji": "🌲",
+        "accepted": [
+          "biome"
+        ]
+      },
+      {
+        "pt": "chefão",
+        "en": "boss",
+        "emoji": "👹",
+        "accepted": [
+          "boss"
+        ]
+      },
+      {
+        "pt": "inventário",
+        "en": "inventory",
+        "emoji": "🎒",
+        "accepted": [
+          "inventory"
+        ]
+      },
+      {
+        "pt": "construção",
+        "en": "building",
+        "emoji": "🏗️",
+        "accepted": [
+          "building"
+        ]
+      },
+      {
+        "pt": "fabricação",
+        "en": "crafting",
+        "emoji": "🔨",
+        "accepted": [
+          "crafting"
+        ]
+      },
+      {
+        "pt": "ferraria",
+        "en": "smithing",
+        "emoji": "⚒️",
+        "accepted": [
+          "smithing"
+        ]
+      },
+      {
+        "pt": "missão",
+        "en": "quest",
+        "emoji": "📜",
+        "accepted": [
+          "quest"
+        ]
+      },
+      {
+        "pt": "ponto de experiência",
+        "en": "experience point",
+        "emoji": "⭐",
+        "accepted": [
+          "experience point"
+        ]
+      },
+      {
+        "pt": "mascote",
+        "en": "pet",
+        "emoji": "🐾",
+        "accepted": [
+          "pet"
+        ]
+      }
+    ],
+    "difícil": [
+      {
+        "pt": "encantamento",
+        "en": "enchantment",
+        "emoji": "✨",
+        "accepted": [
+          "enchantment"
+        ]
+      },
+      {
+        "pt": "redstone",
+        "en": "redstone",
+        "emoji": "🔴",
+        "accepted": [
+          "redstone"
+        ]
+      },
+      {
+        "pt": "sobrevivência",
+        "en": "survival",
+        "emoji": "🔥",
+        "accepted": [
+          "survival"
+        ]
+      },
+      {
+        "pt": "masmorra",
+        "en": "dungeon",
+        "emoji": "🏰",
+        "accepted": [
+          "dungeon"
+        ]
+      },
+      {
+        "pt": "ressurgimento",
+        "en": "respawn",
+        "emoji": "🔁",
+        "accepted": [
+          "respawn"
+        ]
+      },
+      {
+        "pt": "multijogador",
+        "en": "multiplayer",
+        "emoji": "👥",
+        "accepted": [
+          "multiplayer"
+        ]
+      },
+      {
+        "pt": "crafting",
+        "en": "crafting",
+        "emoji": "🔧",
+        "accepted": [
+          "crafting"
+        ]
+      },
+      {
+        "pt": "exploração",
+        "en": "exploration",
+        "emoji": "🧭",
+        "accepted": [
+          "exploration"
+        ]
+      },
+      {
+        "pt": "teletransporte",
+        "en": "teleportation",
+        "emoji": "🌀",
+        "accepted": [
+          "teleportation"
+        ]
+      },
+      {
+        "pt": "recurso",
+        "en": "resource",
+        "emoji": "📦",
+        "accepted": [
+          "resource"
+        ]
+      },
+      {
+        "pt": "modo criativo",
+        "en": "creative mode",
+        "emoji": "🎨",
+        "accepted": [
+          "creative mode"
+        ]
+      },
+      {
+        "pt": "modo de aventura",
+        "en": "adventure mode",
+        "emoji": "🧭",
+        "accepted": [
+          "adventure mode"
+        ]
+      },
+      {
+        "pt": "mundo aberto",
+        "en": "open world",
+        "emoji": "🌍",
+        "accepted": [
+          "open world"
+        ]
+      },
+      {
+        "pt": "mecânica de jogo",
+        "en": "game mechanic",
+        "emoji": "⚙️",
+        "accepted": [
+          "game mechanic"
+        ]
+      },
+      {
+        "pt": "atualização",
+        "en": "update",
+        "emoji": "🔄",
+        "accepted": [
+          "update"
+        ]
+      }
+    ]
+  }
+}
